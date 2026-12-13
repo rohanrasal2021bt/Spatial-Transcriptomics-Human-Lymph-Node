@@ -1,0 +1,19 @@
+# Raw and processed datasets
+data/raw/
+data/processed/
+*.h5ad
+*.h5
+*.mtx
+*.mtx.gz
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Temporary files
+*.log
+.DS_Store
